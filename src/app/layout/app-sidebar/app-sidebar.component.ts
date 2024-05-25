@@ -1,0 +1,11 @@
+import { Component } from '@angular/core';
+import { MenuComponent } from './menu/menu.component';
+
+@Component({
+  selector: 'app-sidebar',
+  standalone: true,
+  imports: [MenuComponent],
+  templateUrl: './app-sidebar.component.html',
+  styles: ``,
+})
+export class AppSidebarComponent {}

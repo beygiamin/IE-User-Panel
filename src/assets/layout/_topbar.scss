@@ -1,0 +1,53 @@
+.layout-topbar {
+  position: fixed;
+  height: auto;
+  min-height: 7rem;
+  z-index: 997;
+  left: 0;
+  top: 0;
+  width: calc(100vw - 19.7rem);
+  padding: 0 2rem;
+  transition: left $transitionDuration;
+  display: flex;
+  align-items: center;
+}
+
+.topbar-left {
+  margin-right: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.topbar-notification {
+  @apply mx-3 rounded-full w-auto aspect-square  bg-white flex justify-center items-center relative cursor-pointer  transition-colors;
+
+  height: 33px;
+
+  &:hover {
+    background-color: var(--surface-hover);
+  }
+
+  img {
+    width: 15px;
+  }
+  .dot-status {
+    @apply rounded-full;
+
+    z-index: 2;
+    top: 9px;
+    right: 7px;
+    display: inline-flex;
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    border: 2px solid transparent;
+
+    &.message {
+      @apply animate-pulse;
+      border: 2px solid #fff;
+
+      background-color: var(--red-600);
+    }
+  }
+}

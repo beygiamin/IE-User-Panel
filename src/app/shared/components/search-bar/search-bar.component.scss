@@ -1,0 +1,45 @@
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 3rem;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid transparent;
+
+  border-radius: 25px;
+  padding: 8px 10px;
+  width: 200px;
+  background-color: var(--surface-card);
+  @apply transition-colors;
+
+  &:hover {
+    border: 1px solid var(--surface-border);
+    background-color: var(--surface-hover);
+  }
+}
+
+.search-bar input {
+  color: var(--text-color);
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  width: 100%;
+  margin-right: 10px;
+  background-color: transparent;
+}
+
+.search-bar input::placeholder {
+  text-align: right;
+}
+
+.search-bar svg {
+  width: 20px;
+  height: 20px;
+  .a {
+    fill: var(--text-color);
+  }
+}

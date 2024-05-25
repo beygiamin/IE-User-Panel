@@ -1,0 +1,14 @@
+.ie-icon {
+  font-style: normal; /* Removes italic style */
+  display: inline-block; /* Ensures it behaves like an inline element */
+  width: 24px; /* Set width of the icon */
+  height: 24px; /* Set height of the icon */
+  background-size: contain; /* Ensures the icon fits within the element */
+  background-repeat: no-repeat; /* Prevents repeating the icon */
+  background-position: center; /* Centers the icon within the element */
+  vertical-align: middle; /* Aligns with text if used inline */
+
+  &.ie-dashboard {
+    background-image: url("../images/Notifications.svg"); /* Path to your custom icon */
+  }
+}

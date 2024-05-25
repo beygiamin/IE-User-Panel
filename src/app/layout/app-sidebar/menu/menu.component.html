@@ -1,0 +1,14 @@
+<!-- <div class="container">
+  <div class="dashboard">داشبورد</div>
+  <div class="orders">
+    <span>سفارشات من</span>
+    <div class="icon icon-cart"></div>
+  </div>
+</div> -->
+
+<ul class="layout-menu">
+  @for(item of [1,2];let i = $index;track i) {
+  <li app-menu-item [item]="item" [index]="i"></li>
+
+  }
+</ul>

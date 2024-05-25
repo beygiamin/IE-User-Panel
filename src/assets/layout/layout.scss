@@ -1,0 +1,15 @@
+@import "variables";
+@import "main";
+@import "content";
+@import "typography";
+@import "fonts";
+@import "menu";
+@import "topbar";
+@import "responsive";
+
+.divider {
+  $border: 0.5px solid var(--gray-400);
+  @apply h-9 mx-5;
+  border-left: $border;
+  border-right: $border;
+}

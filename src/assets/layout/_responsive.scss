@@ -1,0 +1,9 @@
+@media (max-width: 1024px) {
+  .layout-topbar {
+    width: 100%;
+  }
+
+  .layout-sidebar {
+    transform: translateX(100%);
+  }
+}

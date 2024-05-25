@@ -1,0 +1,23 @@
+<div class="layout-topbar">
+  <div class="flex w-full flex-wrap">
+    <div class="topbar-right">
+      <h1 class="font-bold mb-0">داشبورد شخصی</h1>
+      <small>خوش آمدید</small>
+    </div>
+
+    <div class="topbar-left">
+      <div class="topbar-notification">
+        <span
+          class="dot-status"
+          [ngClass]="{
+            message: true
+          }"
+        ></span>
+        <img src="assets/images/Notifications.svg" alt="Notification" />
+      </div>
+      <div class="topbar-search"><app-search-bar /></div>
+      <span class="divider"></span>
+      <div class="topbar-profile"><app-profile-header /></div>
+    </div>
+  </div>
+</div>
