@@ -7,7 +7,8 @@
     "build": "ng build && npx postcss ./dist/ie-user-panel/browser/*.css -r",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "build:css": "npx postcss ./dist/ie-user-panel/browser/*.css -r"
+    "build:css": "npx postcss ./dist/ie-user-panel/browser/*.css -r",
+    "madge": "npx madge  --extensions ts --image ./madge/graph.svg ./src/app"
   },
   "private": true,
   "dependencies": {
